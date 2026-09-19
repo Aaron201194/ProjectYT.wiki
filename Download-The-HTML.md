@@ -1,1 +1,7 @@
-The HTML is a work in progress for now, will be released when it's been finished enough to function.
+The first HTML will be released under the tags HTML##
+
+## = Version number
+
+The HTML will be relatively small on purpose, so you don't waste storage space.
+
+HTMLs are **NOT** source code, they are finished products, if you want the .sb3 file you can buy it for $1 [here](https://aaron201194lol.itch.io/projectyt).
