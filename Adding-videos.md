@@ -3,12 +3,6 @@ Use this form to submit videos for review
 
 They will be manually reviewed.
 ***
-**File Sizes**
-***
-25MB and under - Main Repo
-
-Anything bigger - Releases page
-***
    **Recommended Video Properties**
 ***
 * Frame Rate: 30 FPS
